@@ -1,0 +1,7 @@
+=== Portfolio Report ===
+AAPL    10      $180      $1800     
+TSLA    20      $250      $5000     
+AMZN    30      $190      $5700     
+MSFT    40      $420      $16800    
+
+Total Portfolio Value: $29300
